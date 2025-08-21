@@ -1,0 +1,16 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: web-pod
+  labels:
+    app: web
+    env: prod
+    createdBy: Nandini
+spec:
+  containers:
+    - name: nginx-container
+      image: nginx
+      #kubectl apply -f /root/web-pod.yaml- to create a pod
+      #kubectl describe  pod node-api - to describe pods
+      #kubectl get pods - to list all pods
+      #mv old filename newfilename- to rename file
